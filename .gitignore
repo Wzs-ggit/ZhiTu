@@ -1,0 +1,12 @@
+/data/
+/models/
+/download_data.py
+/download_models.py
+/.local/
+/.venv/
+__pycache__/
+*.py[cod]
+*.sqlite*
+.env
+.idea/
+.vscode/
