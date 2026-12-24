@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知图 · 本地资料库</title>
+<link rel="stylesheet" href="/style.css"><script src="/ui.js" defer></script>
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+    <rect x="2" y="2" width="36" height="36" rx="11" fill="#badfbd"/><path d="M8 27 17 13l6 10 4-6 6 10H8Z" fill="#194e42"/><circle cx="26" cy="11" r="3.4" fill="#fffcef"/>
+  </svg>知图 <span>ZhiTu</span></div>
+  <div class="kicker">我的资料</div>
+  <nav>
+    <button data-view="image"><i data-i="image"></i>图片库<small id="imageCount"></small></button>
+    <button data-view="paper"><i data-i="paper"></i>论文库<small id="paperCount"></small></button>
+    <button data-view="star"><i data-i="star"></i>我的收藏<small id="starCount"></small></button>
+    <button id="archive"><i data-i="folder"></i>智能归档</button>
+  </nav>
+  <div class="divider"></div>
+  <div class="kicker">最近搜索<button id="clearHistory" title="清空记录" aria-label="清空记录"><i data-i="trash"></i></button></div>
+  <div id="recent"></div>
+  <div class="sideEnd">
+    <button id="help"><i data-i="help"></i>使用帮助</button>
+    <div class="machine"><i data-i="monitor"></i><div>本地工作空间<small id="total"></small></div></div>
+  </div>
+</aside>
+<button id="shade" aria-label="关闭导航"></button>
+<main>
+<header>
+  <button id="menu" title="切换侧栏" aria-label="切换侧栏"><i data-i="panel"></i></button>
+  <span class="crumb">工作空间<i data-i="right"></i></span><b id="title">图片库</b>
+  <div class="local"><span></span>本地运行</div>
+  <button class="primary" id="import"><i data-i="plus"></i>导入资料</button>
+</header>
+<div class="content">
+  <section class="hero">
+    <h1><span id="headline">以文搜图</span><i data-i="spark"></i></h1>
+    <form id="search">
+      <i data-i="search"></i><input name="q" id="query" aria-label="搜索内容" autocomplete="off" maxlength="400">
+      <button id="reset" type="button" title="清除搜索" aria-label="清除搜索" hidden><i data-i="x"></i></button>
+      <button class="primary" type="submit" id="go">搜索</button>
+    </form>
+    <div id="examples"></div>
+  </section>
+  <div class="toolbar">
+    <h2 id="label">全部图片</h2><span id="count"></span>
+    <button id="back" hidden>返回全部</button>
+    <label class="sort"><i data-i="sort"></i><select id="sort" aria-label="排序"></select><i data-i="down"></i></label>
+    <div class="toggle">
+      <button id="grid" title="网格视图" aria-label="网格视图"><i data-i="grid"></i></button>
+      <button id="list" title="列表视图" aria-label="列表视图"><i data-i="list"></i></button>
+    </div>
+  </div>
+  <div id="results" aria-live="polite"></div>
+  <button id="more" class="secondary" hidden>加载更多</button>
+</div>
+</main>
+<dialog id="dialog"></dialog><div id="toast" role="status" hidden></div>
+</body></html>
